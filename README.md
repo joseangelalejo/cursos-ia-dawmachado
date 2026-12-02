@@ -2,6 +2,8 @@
 
 Apuntes de los cursos de Kaggle Learn que manda el profesor para la asignatura de IA. Están hechos a partir de los tutoriales y ejercicios de cada curso.
 
+> **Aviso de autoría:** son apuntes personales basados en los tutoriales de [Kaggle Learn](https://www.kaggle.com/learn). El contenido original (explicaciones, datasets y ejemplos de código) pertenece a sus autores y a Kaggle; cada apunte enlaza al tutorial del que procede. Aquí no se publican las soluciones de los ejercicios.
+
 - **Curso**: 2º DAW (2026-2027)
 - **Plataforma**: [Kaggle Learn](https://www.kaggle.com/learn)
 - **Fecha de realización**: 2026-12-02
