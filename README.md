@@ -27,3 +27,7 @@ cursos-ia-dawmachado/
     ├── README.md
     └── 01-…05-*.md
 ```
+
+## Licencia
+
+Mis apuntes están bajo licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](LICENSE). Puedes copiarlos, adaptarlos y redistribuirlos citando mi autoría y enlazando este repositorio. Los tutoriales, datasets y ejemplos originales siguen siendo de sus autores y de Kaggle.
